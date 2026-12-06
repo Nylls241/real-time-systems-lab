@@ -3,8 +3,8 @@
 
 #include <string>
 
-#include "../models/TaskSet.hpp"
-#include "../models/Task.hpp"
+#include "TaskSet.hpp"
+#include "Task.hpp"
 
 /**
  * @class ScenarioLoader
@@ -23,11 +23,7 @@ public:
      * @param filename Path to the scenario configuration file.
      * @return A TaskSet containing the loaded tasks.
      */
-    TaskSet loadScenario(const std::string& filename) const {
-        // I don't have the syntax unfornately, but 
-        // Here is the logic read the file (so the file has to respect a format no?)
-        // each thing in the file become a task in such of kind 
-    };
+    TaskSet loadScenario(const std::string& filename) const ;
 };
 
 #endif // SCENARIO_LOADER_HPP

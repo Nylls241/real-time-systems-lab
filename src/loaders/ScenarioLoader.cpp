@@ -1,4 +1,4 @@
-#include "ScenarioLoader.hpp"
+#include "../../include/ScenarioLoader.hpp"
 
 #include <fstream>
 #include <sstream>
