@@ -1,0 +1,4 @@
+id,name,period,executionTime,deadline
+1,Temperature,100,10,100
+2,Vibration,50,8,40
+3,Pressure,200,30,150
