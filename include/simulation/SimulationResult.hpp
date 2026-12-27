@@ -14,7 +14,6 @@ class JobExecution {
         std::optional<unsigned int> completionTime; 
         unsigned int absoluteDeadline; 
         unsigned int executionTime; 
-
 };
 
 // An interval during which a Job uses the processor.
@@ -32,6 +31,16 @@ class SimulationResult {
         std::vector<ExecutionSegment> executionTimeline;
         std::vector<JobExecution> jobExecutions; 
         unsigned int simulationDuration; 
+
+    public : 
+        // Constructors 
+
+        // Getters
+
+        // Setters 
+        void SetAlgorithm(std::string NameAlgoUse);
+
+        // Methods (Actions)
 
 };
 
