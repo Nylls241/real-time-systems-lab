@@ -1,0 +1,3 @@
+name,period,executionTime,deadline
+FastPeriodicControl,4,1,4
+UrgentSensorProcessing,5,2,2

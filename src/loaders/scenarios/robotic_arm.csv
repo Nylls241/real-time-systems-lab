@@ -1,0 +1,5 @@
+name,period,executionTime,deadline
+EncoderSampling,5,1,5
+MotorControl,10,2,8
+TrajectoryUpdate,20,3,15
+VisionInspection,40,8,30

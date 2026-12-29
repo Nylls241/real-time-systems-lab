@@ -17,10 +17,13 @@ add_library(scheduler_core
     src/models/Task.cpp
     src/models/TaskSet.cpp
     src/loaders/ScenarioLoader.cpp
+    src/simulation/SchedulingSimulator.cpp
+    src/simulation/SimulationResult.cpp
 )
 
 target_include_directories(scheduler_core PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
 
 # Enable CMake's test runner (CTest)
@@ -31,6 +34,7 @@ add_executable(unit_tests
     tests/models/test_Task.cpp
     tests/models/test_TaskSet.cpp
     tests/loaders/test_ScenarioLoader.cpp
+    tests/simulation/test_SchedulingSimulator.cpp
 )
 
 # Link your core library + GTest (gtest_main provides the main() function)
