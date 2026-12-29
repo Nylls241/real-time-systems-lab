@@ -7,14 +7,16 @@ class SimulationResult;
 /**
  * @brief Simulates the scheduling of real-time task sets using different scheduling policies.
  *
- * The simulator supports RM (Rate Monotonic) and EDF (Earliest Deadline First).
- * It takes a TaskSet as input and produces a SimulationResult.
+ * The simulator takes a validated TaskSet as input and simulates one
+ * hyperperiod, returning job records and a processor execution timeline.
  */
 class SchedulingSimulator {
 public:
 
     /**
-     * @brief Simulates a task set using the Earliest Deadline First (EDF) policy.
+     * @brief Simulates a task set using preemptive Earliest Deadline First.
+     *
+     * At each time unit, the ready job with the earliest absolute deadline runs.
      *
      * @param tasks The set of real-time tasks to be simulated.
      * @return The result of the EDF scheduling simulation.
@@ -22,7 +24,7 @@ public:
     SimulationResult SimulateEDF(const TaskSet& tasks);
 
     /**
-     * @brief Simulates a task set using the Rate Monotonic (RM) policy.
+     * @brief Simulates a task set using preemptive Rate Monotonic.
      *
      * RM assigns fixed priorities based on task periods:
      * tasks with shorter periods receive higher priorities.

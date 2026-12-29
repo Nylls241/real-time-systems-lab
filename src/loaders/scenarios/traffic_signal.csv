@@ -1,0 +1,5 @@
+name,period,executionTime,deadline
+PedestrianButtonPoll,20,1,10
+VehicleSensorPoll,50,2,20
+SignalPhaseUpdate,100,4,50
+ControllerHealthLog,1000,10,1000
