@@ -248,7 +248,7 @@ These simulations only model the listed periodic tasks on an ideal single proces
 | Version | Deliverable | Status | Key Features |
 | --- | --- | --- | --- |
 | **`v0.1.0`** | **Deliverable 1** | ✅ **Released** | `Task` ($0 < C \le D \le T$), `TaskSet`, CSV `ScenarioLoader`, GoogleTest suite |
-| **`v0.2.0`** | **Deliverable 2** | 🚧 **Core implemented; repository pending** | EDF/RM simulation, per-job deadline outcomes, Gantt-chart PDF report; `ResultRepository` persistence remains |
+| **`v0.2.0`** | **Deliverable 2** | ✅ **Released** | EDF/RM simulation, per-job deadline outcomes, Gantt-chart PDF report; `ResultRepository` persistence remains |
 | **`v0.3.0`** | **Deliverable 3** | ⏳ Planned | Native Linux real-time execution & `PerformanceMonitor` telemetry |
 | **`v0.4.0`** | **Deliverable 4** | ⏳ Planned | System stress campaigns (`stress-ng`), `ftrace`/`perf` tracing, `PREEMPT_RT` comparison |
 | **`v1.0.0`** | **Deliverable 5** | ⏳ Planned | Automated theoretical vs. empirical gap analysis & reproducible benchmark suite |
